@@ -33,7 +33,7 @@ There are two default plugin flows of making a Worldline transaction:</p>
 	<li>Single payment (available payment methods will be loaded via an API connection with Worldline and will be stored as separate shop payment methods)</li>
 </ul>
 
-<p>Functionality of the plugin covers following basic features:&nbsp;</p>
+<p>Functionality of the plugin covers the following basic features:&nbsp;</p>
 
 <ul>
 	<li>Secure payment in your online shop for your clients</li>
@@ -42,7 +42,7 @@ There are two default plugin flows of making a Worldline transaction:</p>
 	<li>Transaction status check, payment capture, refunds, cancellations all possible to make by the merchant directly from the Shopware Backend</li>
 	<li>All transaction operations can be done partially if the payment method in question supports them</li>
 	<li>Worldline webhook guarantees that the changes made to a Worldline transaction in the Worldline Backoffice will be transmitted to the shop automatically</li>
-	<li>a Worldline plugin cron-job allows you to automate the processing of a large number of payments and specify them to your needs</li>
+	<li>A Worldline plugin cron-job allows you to automate the processing of a large number of payments and specify them to your needs</li>
 </ul>
 
 <p>For reference to the supported Worldline payment methods see:&nbsp;<a href="https://epayments.developer-ingenico.com/payment-methods/view-by-country/">https://epayments.developer-ingenico.com/payment-methods/view-by-country/</a></p>
@@ -196,7 +196,7 @@ Note that you can rename the payment methods in the way you like.</p>
 
 <h2 id="section8">8. MOTO (Mail Order Telephone Order)</h2>
 
-<p>Worldline Plugin supports creating MOTO orders, i.e. orders that are given either per email or via telefone, so that payment credentials are given to the shop manager directly and he executes the payment himself, operating in the shop admin panel.&nbsp;</p>
+<p>The Worldline plugin supports creating MOTO orders, i.e. orders that are given either per email or via telefone, so that payment credentials are given to the shop manager directly and he executes the payment himself, operating in the shop admin panel.&nbsp;</p>
 
 <p>Here we describe how you can conduct a payment for a MOTO order:&nbsp;</p>
 
@@ -222,7 +222,7 @@ Note that you can rename the payment methods in the way you like.</p>
 
 <p>In your Worldline/Ingenico Backoffice, go to <em>Configuration - Technical Information - API Settings:</em>&nbsp;create an API Key, which you will need to enter in your Shopware Backend configuration.&nbsp;<br />
 <br />
-For configuration of the webhook, create a webhook Key, and enter your webhook endpoint URL in the form:&nbsp;<a href="http://YOUR_SHOP_URL/wordline/payment/webhook">http://YOUR_SHOP_URL/wordline/payment/webhook</a>&nbsp;</p>
+For configuration of the webhook, create a webhook key, and enter your webhook endpoint URL in the form:&nbsp;<a href="http://YOUR_SHOP_URL/wordline/payment/webhook">http://YOUR_SHOP_URL/wordline/payment/webhook</a>&nbsp;</p>
 
 ![image](https://github.com/mediaopt/moptworldline/assets/138779501/81676cd6-421b-435d-ba02-5479928e6ffb)
 
