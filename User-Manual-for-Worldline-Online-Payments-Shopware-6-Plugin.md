@@ -14,8 +14,6 @@
   </ul>
 </nav>
 
-
-
 <p><img alt="" data-rich-file-id="1557" src="/system/rich/rich_files/rich_files/000/001/557/original/logo-worldline.png" /></p>
 
 <p>Shopware 6 versions: from 6.1.0.0<br />
