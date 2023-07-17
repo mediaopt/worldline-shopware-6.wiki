@@ -199,7 +199,7 @@ Note that you can rename the payment methods in the way you like.</p>
 
 <p>Here we describe how you can conduct a payment for a MOTO order:&nbsp;</p>
 
-<p>You start with creating an order via shopware admin panel (Orders -&gt; Add order).</p>
+<p>You start with creating an order via shopware admin panel (Orders &#8594; Add order).</p>
 
 <p>Then you fill out all customer and order items relevant information and&nbsp;choose &quot;Worldline&quot; (Worldline full redirect) payment method as payment method for this order:</p>
 
@@ -207,7 +207,7 @@ Note that you can rename the payment methods in the way you like.</p>
 
 ![image](https://github.com/mediaopt/moptworldline/assets/138779501/334d0e65-4362-4842-b41c-52ea0f2d0287)
 
-<p>Now save the order and open it again, now at the bottom of the order page you can see the Worldline transaction control with &quot;pay for order&quot; button:</p>
+<p>Now save the order and open it again, now at the bottom of the order page you can see the Worldline transaction control with the &quot;Pay for order&quot; button:</p>
 
 ![image](https://github.com/mediaopt/moptworldline/assets/138779501/c42cbc86-d996-4fe1-9406-40ee257367b7)
 
