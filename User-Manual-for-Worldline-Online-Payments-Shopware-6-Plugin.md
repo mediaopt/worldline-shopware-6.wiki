@@ -14,8 +14,7 @@
   </ul>
 </nav>
 
-<p><img alt="" data-rich-file-id="1557" src="/system/rich/rich_files/rich_files/000/001/557/original/logo-worldline.png" /></p>
-
+![image](https://github.com/mediaopt/moptworldline/assets/138779501/193642f0-9d43-4ef8-8f58-e063aa28294b)
 <p>Shopware 6 versions: from 6.1.0.0<br />
 Plugin version: 1.0.0<br />
 Plugin language : English / ...</p>
@@ -25,7 +24,7 @@ Plugin language : English / ...</p>
 
 <h2 id="section1">1. About the Plugin</h2>
 
-<p>This&nbsp;Worldline ePayments Shopware 6 plugin&nbsp;provides an opportunity to handle all payment methods, which are offered by Worldline ePayments.<br />
+<p>The&nbsp;Worldline ePayments Shopware 6 plugin&nbsp;provides an opportunity to handle all payment methods, which are offered by Worldline ePayments.<br />
 There are two default plugin flows of making a Worldline transaction:</p>
 
 <ul>
