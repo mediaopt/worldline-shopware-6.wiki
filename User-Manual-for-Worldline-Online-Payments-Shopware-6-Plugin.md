@@ -167,7 +167,7 @@ Note that you can rename the payment methods in the way you like.</p>
 
 <p>Now you can do (partial) refund in the same way as for &quot;Capture&quot; and &quot;Cancel&quot;. The refunded items are moved to the &quot;refunded&quot; tab.&nbsp;</p>
 
-<p>Further&nbsp;we describe how to conduct partial operations <strong>amountwise.</strong></p>
+<p>Further&nbsp;we describe how to conduct partial operations <strong>amount-wise.</strong></p>
 
 <p>To achieve this, simply do not choose any items and operate directly the amount field near the &quot;Capture&quot; and &quot;Cancel&quot; buttons, in the example below an amount of 70 was entered instead of default 100:&nbsp;</p>
 
