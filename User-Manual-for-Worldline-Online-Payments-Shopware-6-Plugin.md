@@ -68,27 +68,26 @@ There are two default plugin flows of making a Worldline transaction:</p>
 
 ![image](https://github.com/mediaopt/moptworldline/assets/138779501/ad66bdb1-a64b-4de3-855d-6be84485148e)
 
-<p>There you will see the following configuration fields:&nbsp;</p>
+<p>There you will see the following configuration fields for your Sandbox system (<b>select <i>Sandbox credentials</i></b>) or your live system (<b>select <i>Live credentials</i></b>), the following will focus on the live system, the sandbox configuration works the same way:&nbsp;</p>
 
-![image](https://github.com/mediaopt/moptworldline/assets/138779501/c7077548-8200-445a-95d3-9338282606e3)
+![sc1](https://github.com/mediaopt/moptworldline/assets/138779501/e28916d1-714e-486a-939a-f3a838c6ed66)
 
 <ul>
-	<li>Merchant Id: Your Worldline merchant ID</li>
-	<li>API Key: Your Worldline API Key, configured in the Worldline backoffice, see Worldline Backoffice Configuration</li>
-	<li>API Secret:&nbsp;Your Worldline API Secret, configured in the Worldline backoffice, see Worldline Backoffice Configuration</li>
+	<li>Live merchant Id: Your Worldline merchant ID</li>
+	<li>Live API Key: Your Worldline API Key, configured in the Worldline backoffice, see Worldline Backoffice Configuration</li>
+	<li>Live API Secret:&nbsp;Your Worldline API Secret, configured in the Worldline backoffice, see Worldline Backoffice Configuration</li>
 </ul>
 
-![image](https://github.com/mediaopt/moptworldline/assets/138779501/4a745d3f-1fa4-42f5-8a74-0c9ba0795a45)
+![sc2](https://github.com/mediaopt/moptworldline/assets/138779501/3ee84328-1f71-475d-beab-db3f5462d832)
 
 <ul>
-	<li>Webhook key: Your webhook key, configured in the Worldline backoffice, see Worldline Backoffice Configuration</li>
-	<li>Webhook secret: Your webhook secret,&nbsp;configured in the Worldline backoffice, see Worldline Backoffice Configuration</li>
+	<li>Live webhook key: Your webhook key, configured in the Worldline backoffice, see Worldline Backoffice Configuration</li>
+	<li>Live webhook secret: Your webhook secret,&nbsp;configured in the Worldline backoffice, see Worldline Backoffice Configuration</li>
 	<li>Live endpoint: host for the live endpoint that your Worldline/Ingenico account provides</li>
-	<li>Sandbox endpoint: host for the sandbox&nbsp;endpoint that your Worldline/Ingenico account provides</li>
-	<li>Return URL: URL to be called when finalizing transaction</li>
+	<li>Live return URL: URL to be called when finalizing transaction</li>
 </ul>
 
-![image](https://github.com/mediaopt/moptworldline/assets/138779501/1b086b32-1ee9-4028-bbe4-f953cf6d91dc)
+![sc3](https://github.com/mediaopt/moptworldline/assets/138779501/f607bd51-447b-4941-b626-38b2d9f786c5)
 
 <ul>
 	<li>Full redirect template name: a name for the template you wish to use with the full redirect method. It must be uploaded in your Worldline account, the plugin will refer to it by the name.</li>
@@ -97,7 +96,9 @@ There are two default plugin flows of making a Worldline transaction:</p>
 	<li>Test connection: test your API connection</li>
 </ul>
 
-![image](https://github.com/mediaopt/moptworldline/assets/138779501/d9c56199-6712-40c0-a557-cf579e1eac82)
+![sc4paymentmethods](https://github.com/mediaopt/moptworldline/assets/138779501/f323bec9-729b-4ebd-bd30-ba3e5f2f6933)
+![sc5](https://github.com/mediaopt/moptworldline/assets/138779501/4aedc7c6-eba6-4993-9adc-084956128eab)
+
 
 <ul>
 	<li>Payment methods: after choosing a channel, you will see a list of all payment methods that you have activated in your Worldline Backoffice. Default setting is full redirect, iframe and card tokens for all channels.</li>
