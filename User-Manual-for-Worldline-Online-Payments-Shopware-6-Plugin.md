@@ -104,7 +104,6 @@ There are two default plugin flows of making a Worldline transaction:</p>
 	<li>Payment methods: after choosing a channel, you will see a list of all payment methods that you have activated in your Worldline Backoffice. Default setting is full redirect, iframe and card tokens for all channels.</li>
 	<li>Group cards: if you activate this setting, all cards payment methods in the full redirect will be grouped as a single payment method.</li>
 	<li>Automatic Capture: cronjob configuration, it will look for&nbsp;the orders made in space of the specified time (not at all, immediately, 1 day, etc) and capture their payments. Direct sales are available under &quot;Immediately&quot;.&nbsp;</li>
-	<li>Oney payment option: if you need to use the option W3999, you can type it in here.</li>
 	<li>Automatic Cancellation: cronjob configuration, it will look for the orders with the Worldline transaction status 0 (Created) and 46 (Redirected) and set their order status to &quot;Cancelled&quot;.&nbsp;0 and 46&nbsp;appear when a customer closed the payment page and did not try to complete the payment later on.&nbsp;&nbsp;</li>
 	<li>Log level: choose between DEBUG, INFO and ERROR.</li>
 </ul>
