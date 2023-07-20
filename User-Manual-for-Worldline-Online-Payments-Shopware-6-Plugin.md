@@ -115,7 +115,8 @@ There are two default plugin flows of making a Worldline transaction:</p>
 
 <p>Note that once you activated a payment method here, you don&#39;t have to assign this payment method to a channel manually, the plugin does it for you - this also applies to deactivation.</p>
 
-![image](https://github.com/mediaopt/moptworldline/assets/138779501/87e60fd6-b2e1-4ee7-9857-5067104dd2ef)
+![sc4paymentmethods](https://github.com/mediaopt/moptworldline/assets/138779501/e41016c2-f57a-4a48-85c8-067e1f7b6c4d)
+
 
 <p>Here, Worldline full redirect refers to&nbsp;a hosted checkout page, containing all Worldline payment methods. Worldline Iframe is a hosted tokenization page (a client must enter his credit card details in a loaded iFrame).<br />
 Worldline saved card refers to activated or deactivated card tokenization (see below).<br />
