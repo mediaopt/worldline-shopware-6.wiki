@@ -17,7 +17,7 @@
 ![image](https://github.com/mediaopt/moptworldline/assets/138779501/193642f0-9d43-4ef8-8f58-e063aa28294b)
 <p>Shopware 6 versions: from 6.1.0.0<br />
 Plugin version: 1.0.0<br />
-Plugin language : English / ...</p>
+Plugin language : English / German</p>
 
 <p><strong>This manual shows you step by step how to install the plugin into&nbsp;your online shop. Please test the installation and the configuration of the plugin on a test system before installing it in your live shop.</strong></p>
 
