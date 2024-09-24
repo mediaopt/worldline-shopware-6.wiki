@@ -228,7 +228,7 @@ For configuration of the webhook, create a webhook key, and enter your webhook e
 ![image](https://github.com/mediaopt/moptworldline/assets/138779501/81676cd6-421b-435d-ba02-5479928e6ffb)
 
 <p>&nbsp;</p>
-<h2 id="section9">9. Support/Support Form</h2>
+<h2 id="section10">10. Support/Support Form</h2>
 
 <p>If you have any issues with the plugin, you can contact support@mediaopt.de. There is also an integrated support form in the plugin backend that you can use to contact us. </em></p>
 
