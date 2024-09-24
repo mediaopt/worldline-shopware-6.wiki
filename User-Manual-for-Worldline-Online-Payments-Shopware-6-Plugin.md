@@ -11,6 +11,7 @@
     <li><a href="#section7">7. Cronjobs (Automatic Cancellation and Capture)</a> 
     <li><a href="#section8">8. MOTO (Mail Order Telephone Order)</a> 
     <li><a href="#section9">9. Worldline Backoffice Configuration</a> 
+    <li><a href="#section10">10. Support/Support Form</a> 
   </ul>
 </nav>
 
@@ -227,4 +228,19 @@ For configuration of the webhook, create a webhook key, and enter your webhook e
 ![image](https://github.com/mediaopt/moptworldline/assets/138779501/81676cd6-421b-435d-ba02-5479928e6ffb)
 
 <p>&nbsp;</p>
+<h2 id="section9">9. Support/Support Form</h2>
+
+<p>If you have any issues with the plugin, you can contact support@mediaopt.de. There is also an integrated support form in the plugin backend that you can use to contact us. </em></p>
+
+![image](https://github.com/user-attachments/assets/45d6bbb3-4687-4873-beee-efba2407674d)
+
+<p>Enter your **contact email** to receive any replies regarding your inquiry on this email.
+
+Enter a **short message** describing any issues or recommendations you want to share.
+
+You also have the option to **create an account for the development team** to access your shop backend (given that you have the rights to create another account).
+
+Additionally, you can **attach the logs** and **download** them if you wish to do so.</em></p>
+
+
 
