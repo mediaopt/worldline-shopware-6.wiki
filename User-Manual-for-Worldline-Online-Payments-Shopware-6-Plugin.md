@@ -230,7 +230,7 @@ For configuration of the webhook, create a webhook key, and enter your webhook e
 <p>&nbsp;</p>
 <h2 id="section10">10. Support/Support Form</h2>
 
-<p>If you have any issues with the plugin, you can contact support@mediaopt.de. There is also an integrated support form in the plugin backend that you can use to contact us. </em></p>
+<p>If you have any issues with the plugin, you can contact <b>support@mediaopt.de</b>. There is also an integrated support form in the plugin backend that you can use to contact us. </em></p>
 
 ![image](https://github.com/user-attachments/assets/45d6bbb3-4687-4873-beee-efba2407674d)
 
