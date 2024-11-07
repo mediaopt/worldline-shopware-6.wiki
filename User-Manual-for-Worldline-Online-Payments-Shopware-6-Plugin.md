@@ -223,9 +223,9 @@ Note that you can rename the payment methods in the way you like.</p>
 
 <p>In your Worldline/Ingenico Backoffice, go to <em>Configuration - Technical Information - API Settings:</em>&nbsp;create an API Key, which you will need to enter in your Shopware Backend configuration.&nbsp;<br />
 <br />
-For configuration of the webhook, create a webhook key, and enter your webhook endpoint URL in the form:&nbsp;<a href="http://YOUR_SHOP_URL/worldline/payment/webhook">http://YOUR_SHOP_URL/wordline/payment/webhook</a>&nbsp;</p>
+For configuration of the webhook, create a webhook key, and enter your webhook endpoint URL in the form:&nbsp;<a href="http://YOUR_SHOP_URL/worldline/payment/webhook">http://YOUR_SHOP_URL/worldline/payment/webhook</a>&nbsp;</p>
 
-![image](https://github.com/mediaopt/moptworldline/assets/138779501/81676cd6-421b-435d-ba02-5479928e6ffb)
+![Screenshot 2022-08-18 134848_2](https://github.com/user-attachments/assets/5c915267-7859-4d46-bbbc-117a1ba6c3f4)
 
 <p>&nbsp;</p>
 <h2 id="section10">10. Support/Support Form</h2>
